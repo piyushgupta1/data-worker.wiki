@@ -28,7 +28,7 @@ const sampleData = [
         flat: false,
         groupingOptions: [
           { sortMode: SortingMode.ASC, attribute: 'dep' },
-          { sortMode: SortingMode.DSC, attribute: 'name' }
+          { sortMode: SortingMode.ASC, attribute: 'name' }
         ]
       })
 
