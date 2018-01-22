@@ -14,23 +14,23 @@ const sampleData = [
 ]
 
  const dw = new DataWorker()
- dw.input(sampleData).group({
+ dw.group({
           mode: GroupingMode.ONLY_GROUP,
           flat: false,
           groupOn: ['dep', 'name']
         })
-        .complete()
+        .execute(sampleData)
 
  // Or to add sorting of keys as well
 
- dw.input(sampleData).group({
+ dw.group({
         mode: GroupingMode.GROUP_SORT,
         flat: false,
         groupingOptions: [
           { sortMode: SortingMode.ASC, attribute: 'dep' },
           { sortMode: SortingMode.ASC, attribute: 'name' }
         ]
-      })
+      }).execute(sampleData)
 
 //result 
 [
@@ -132,12 +132,11 @@ const sampleData = [
 ]
 
  const dw = new DataWorker()
- dw.input(sampleData).group({
+ dw.group({
           mode: GroupingMode.ONLY_GROUP,
           flat: true,
           groupOn: ['dep', 'name']
-        })
-        .complete()
+        }).execute(sampleData)
 
 //result 
 [
