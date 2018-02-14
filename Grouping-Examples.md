@@ -2,7 +2,7 @@
 
 #### With nesting and order of elements maintained
 ```javascript
-import DataWorker from 'data-worker';
+import dw from 'data-worker';
 
 const sampleData = [
   { dep: 'First Top', name: 'First child', model: 'value1', size: '320' },
@@ -12,8 +12,6 @@ const sampleData = [
   { dep: 'Third Top', name: 'First Child', model: 'value2', size: '320' },
   { dep: 'Third Top', name: 'Second Child', model: 'value1', size: '320' },
 ]
-
- const dw = new DataWorker()
  dw.group({
           mode: GroupingMode.ONLY_GROUP,
           flat: false,
@@ -120,7 +118,7 @@ const sampleData = [
 
 #### With flat and order of elements not manitained
 ```javascript
-import DataWorker from 'data-worker';
+import dw from 'data-worker';
 
 const sampleData = [
   { dep: 'First Top', name: 'First child', model: 'value1', size: '320' },
@@ -131,7 +129,6 @@ const sampleData = [
   { dep: 'Third Top', name: 'Second Child', model: 'value1', size: '320' },
 ]
 
- const dw = new DataWorker()
  dw.group({
           mode: GroupingMode.ONLY_GROUP,
           flat: true,
