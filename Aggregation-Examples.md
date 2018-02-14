@@ -134,6 +134,7 @@ const result = dw
 ## Aggregation No Group
 
 ```
+import dw from 'data-worker';
 const result = dw
       .aggregate({
         aggr: [Operation.AVERAGE],
