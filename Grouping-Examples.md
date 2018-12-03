@@ -2,7 +2,7 @@
 
 #### With nesting and order of elements maintained
 ```javascript
-import dw from 'data-worker';
+import { AggregatorMode, dw, GroupingMode, Operation, SortingMode } from 'data-worker';
 
 const sampleData = [
   { dep: 'First Top', name: 'First child', model: 'value1', size: '320' },
@@ -118,7 +118,7 @@ const sampleData = [
 
 #### With flat and order of elements not manitained
 ```javascript
-import dw from 'data-worker';
+import { AggregatorMode, dw, GroupingMode, Operation, SortingMode } from 'data-worker';
 
 const sampleData = [
   { dep: 'First Top', name: 'First child', model: 'value1', size: '320' },
