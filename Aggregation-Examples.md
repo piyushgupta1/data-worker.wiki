@@ -18,8 +18,8 @@
 ## Grouping (Flat) with Aggregation
 
 ``` javascript
-import dw from 'data-worker';
- const result = dw
+import { AggregatorMode, dw, GroupingMode, Operation, SortingMode } from 'data-worker';
+const result = dw
       .group({
         mode: GroupingMode.GROUP_SORT,
         flat: true,
@@ -71,7 +71,7 @@ import dw from 'data-worker';
 ## Grouping (Nested) with Aggregation
 
 ``` javascript
-import dw from 'data-worker';
+import { AggregatorMode, dw, GroupingMode, Operation, SortingMode } from 'data-worker';
 const result = dw
       .group({
         mode: GroupingMode.GROUP_SORT,
@@ -134,7 +134,7 @@ const result = dw
 ## Aggregation No Group
 
 ```
-import dw from 'data-worker';
+import { AggregatorMode, dw, GroupingMode, Operation, SortingMode } from 'data-worker';
 const result = dw
       .aggregate({
         aggr: [Operation.AVERAGE],
